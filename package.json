@@ -8,6 +8,6 @@
     "test": "grunt qunit"
   },
   "devDependencies": {
-    "grunt": "~0.3.11"
+    "grunt": "~1.6.1"
   }
 }
